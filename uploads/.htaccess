@@ -1,0 +1,12 @@
+<FilesMatch "(?i)\.(php\d?|phtml|phar|phps|cgi|pl|py|sh|html?|svg|js)$">
+<IfModule mod_authz_core.c>
+Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+Deny from all
+</IfModule>
+</FilesMatch>
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresDefault "access plus 1 year"
+</IfModule>

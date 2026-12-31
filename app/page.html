@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+{{HEAD}}
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@600;700;800;900&family=Exo+2:ital,wght@1,800;1,900&family=Tajawal:wght@500;700&family=Changa:wght@500;700;800&family=Markazi+Text:wght@500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Baloo+Bhaijaan+2:wght@500;600;700;800&display=swap">
+<link rel="icon" href="img/fav.svg">
+<link rel="stylesheet" href="base.css"><link rel="stylesheet" href="demos.css"><link rel="stylesheet" href="d.css"><link rel="stylesheet" href="e.css"><link rel="stylesheet" href="f.css"><link rel="stylesheet" href="g.css"><link rel="stylesheet" href="h.css"><link rel="stylesheet" href="i.css">
+</head>
+<body>
+<header class="bar"><div class="w">
+  <a class="lo" href="#top" data-q="0"><img src="img/logo.svg" alt="Sanad Zad" width="134" height="54"></a>
+  <nav id="nav"><a href="#q1" data-en="{{t1e}}">{{t1}}</a><a href="#q5" data-en="{{t2e}}">{{t2}}</a><a href="#q8" data-en="{{t3e}}">{{t3}}</a><a href="#about" data-en="{{t4e}}">{{t4}}</a><a href="#packages" data-en="{{t5e}}">{{t5}}</a><a href="#contact" data-en="{{t6e}}">{{t6}}</a></nav>
+  <button type="button" class="lang" id="lang" lang="en">English</button>
+  <button type="button" id="mnu" aria-label="القائمة" data-enl="Menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div>
+  <p class="nwn" id="nwn" hidden><span data-en="{{RN1}}">{{RN0}}</span><button type="button" id="nwx" aria-label="اقفل" data-enl="Close">×</button></p></header>
+<main id="home">
+<section class="ride" id="ride" aria-label="مقر سند زاد" data-enl="The Sanad Zad building"><div class="stk" id="stk">
+  <canvas id="c3" role="img" aria-label="مبنى سند زاد مجسم، وشبابيكه عليها المشاريع" data-enl="A 3D model of the Sanad Zad building with projects in its windows"></canvas>
+  <div class="scrim" id="scrim"></div>
+  <div id="hs"></div>
+  <div class="pn say on" id="p0">
+    <h1 data-en="{{t7e}}">{{t7}}</h1>
+    <p class="ld" data-en="{{t8e}}">{{t8}}</p>
+    <div class="cta"><button type="button" class="bt" data-q="1" data-en="{{t9e}}">{{t9}}</button><button type="button" class="tx" data-q="4" data-en="{{t10e}}">{{t10}}</button></div>
+    <ul class="nm">{{NUMS}}<li><span data-en="{{t11e}}">{{t11}}</span></li></ul>
+  </div>
+  <div class="pn cap" id="p1"></div>
+  <div class="tip" id="tip" hidden></div>
+  <div class="pn opn" id="p4"><h2 data-en="{{t12e}}">{{t12}}</h2><p class="ld" data-en="{{t13e}}">{{t13}}</p><ol class="fls" id="fls"></ol></div>
+  <div class="pj" id="pj" role="dialog" aria-label="المشروع" data-enl="Project" hidden></div>
+  <div id="rms"></div>
+  <nav class="lift" id="lift" aria-label="الأسانسير" data-enl="The lift"></nav>
+  <div class="th" id="th" role="dialog" aria-label="الخدمة" data-enl="The service" hidden></div>
+</div></section>
+
+<section class="day" id="how"><div class="w">
+  <h2 data-en="{{t14e}}">{{t14}}</h2>
+  <ol class="stp" id="stp"></ol>
+</div></section>
+
+<section class="bld" id="build"><div class="w">
+  <div class="bt1"><h2 data-en="{{t15e}}">{{t15}}</h2><p class="ld" data-en="{{t16e}}">{{t16}}</p></div>
+  <div class="bs" id="bs" aria-hidden="true"></div>
+  <ol class="bl" id="bl"></ol>
+</div></section>
+
+<section class="day pks" id="packages"><div class="w">
+  <div class="hd"><h2 data-en="{{t17e}}">{{t17}}</h2><p class="ld" data-en="{{t18e}}">{{t18}}</p></div>
+    <div class="curs" id="curs" role="group" aria-label="العملة" data-enl="Currency"></div>
+    <div class="tabs" id="tabs" role="tablist" aria-label="أنواع الباقات" data-enl="Package types"></div>
+    <div class="trio" id="trio" role="tabpanel"></div>
+    <div class="pnote" id="pnote"></div>
+</div></section>
+
+<section class="fqs"><div class="w"><div class="fqh"><h2 data-en="{{t19e}}">{{t19}}</h2><img class="sdf" src="img/snd/design-b.webp" alt="" width="405" height="900" loading="lazy"></div><div class="faq" id="faq"></div></div></section>
+
+<section class="ct" id="contact"><img class="sdc" src="img/snd/lobby-a.webp" alt="" loading="lazy"><div class="w">
+  <div class="bx"><h2 data-en="{{t20e}}">{{t20}}</h2><p class="ld" data-en="{{t21e}}">{{t21}}</p>
+      <form class="frm" id="frm">
+        <div><label for="fn" data-en="{{t22e}}">{{t22}}</label><input id="fn" autocomplete="name"></div>
+        <div><label for="fb" data-en="{{t23e}}">{{t23}}</label><input id="fb" autocomplete="organization"></div>
+        <fieldset class="full rg"><legend data-en="{{t24e}}">{{t24}}</legend><div id="regs"></div></fieldset>
+        <fieldset class="full"><legend data-en="{{t25e}}">{{t25}}</legend>
+          <label><input type="radio" name="m" id="m-call" value="call" checked><span data-en="{{t26e}}">{{t26}}</span></label>
+          <label><input type="radio" name="m" id="m-meet" value="meet"><span data-en="{{t27e}}">{{t27}}</span></label>
+          <p class="hint" data-en="{{t28e}}">{{t28}}</p></fieldset>
+        <div class="full"><span class="lbx" data-en="{{t29e}}">{{t29}}</span><div class="chips" id="chips"></div></div>
+        <div class="full"><label for="fm" data-en="{{t30e}}">{{t30}}</label><textarea id="fm"></textarea></div>
+        <a class="bt full" id="wa" target="_blank" rel="noopener" data-en="{{t31e}}">{{t31}}</a>
+        <p class="no full" id="wan"></p>
+      </form></div>
+  <div class="tls">{{TELS}}</div>
+</div></section>
+</main>
+
+<main id="about" hidden>
+<section class="pst" id="pst" aria-label="الفريق" data-enl="The team">
+  <p class="big" id="big" aria-hidden="true"></p>
+  <div class="cast" id="cast"></div>
+  <div class="shade"></div>
+  <div class="who" id="who" aria-live="polite"></div>
+  <div class="tabz" id="tabz" role="group" aria-label="اختار حد من الفريق" data-enl="Pick a team member"></div>
+</section>
+<section class="day me"><div class="w">
+  <figure><div class="mf"><img src="{{MAINIMG}}" alt="" loading="lazy"></div></figure>
+  <div><h1 id="mnm"></h1><p class="rl" data-en="{{t33e}}">{{t33}}</p>
+    <p class="tx1" data-en="{{t34e}}">{{t34}}</p>
+    <ul class="lk" id="lk"></ul>
+    <a class="bt" href="#contact" data-en="{{t35e}}">{{t35}}</a>
+    <div id="mysoc"></div></div>
+</div></section>
+<section class="dirc"><div class="w">
+  <div><h2 data-en="{{t36e}}">{{t36}}</h2><p class="ld" data-en="{{t37e}}">{{t37}}</p></div>
+  <ol id="dir"></ol>
+</div></section>
+<section class="day abt"><div class="w">
+  <h2 data-en="{{t38e}}">{{t38}}</h2>
+  <p class="lg" data-en="{{t39e}}">{{t39}}</p>
+  <div class="cta"><a class="bt" href="#q1" data-en="{{t40e}}">{{t40}}</a><a class="tx" href="#contact" data-en="{{t41e}}">{{t41}}</a></div>
+</div></section>
+</main>
+<footer class="ft"><div class="w"><a class="lo" href="#top" data-q="0"><img src="img/logo.svg" alt="Sanad Zad" width="158" height="64"></a><p data-en="{{t42e}}">{{t42}}</p><a href="#q1" data-en="{{t1e}}">{{t1}}</a><a href="#q5" data-en="{{t2e}}">{{t2}}</a><a href="#about" data-en="{{t4e}}">{{t4}}</a><a href="#packages" data-en="{{t5e}}">{{t5}}</a><a href="#contact" data-en="{{t6e}}">{{t6}}</a>{{SOCIAL}}</div></footer>
+<div class="dock" id="dock"><div><img class="sdk" src="img/snd/gallery-b.webp" alt="" loading="lazy"><p id="dockt"></p><span id="docki"></span><a class="bt" href="#contact" data-en="{{t44e}}">{{t44}}</a></div></div>
+<dialog id="dlg" aria-label="المشروع" data-enl="Project"></dialog>
+<script>{{SITE}}</script><script src="icons.js"></script><script src="social.js"></script><script src="boot.js"></script><script src="demos.js"></script><script src="core.js"></script><script src="hqm.js"></script><script src="hq3d.js"></script><script src="d.js"></script>
+</body></html>

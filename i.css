@@ -1,0 +1,47 @@
+/* النسخة 10: صور حقيقية للفريق، وسند جوّه كل دور، والكاميرا بتتبع اللي بيتكلم */
+/* ---------- الناس: الصورة حقيقية على طول، واللي بيتكلم بينوّر والأوضة بتهدى حواليه ---------- */
+.zo>img.bg{transition:filter .45s}.rm.foc .zo>img.bg{filter:brightness(.8)}.rm.foc .zo .sc{filter:brightness(.86)}.zo .sc{transition:filter .45s}
+.zo .cw i{-webkit-mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 62%,#0000 100%);mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 62%,#0000 100%);inset:-7% -14%;opacity:0;transition:opacity .4s}
+.zo .cw.on i{opacity:1}
+/* ---------- سند ---------- */
+.zo .snd{z-index:6;pointer-events:none}.snd .sn2{position:absolute;inset:0;transform:translate3d(calc(var(--px,0)*-7px),0,0);transition:transform .35s ease-out,filter .4s}
+.snd .sn2 img{position:absolute;bottom:0;left:var(--x);height:var(--w);width:auto;max-width:none;translate:-50% 0;transform-origin:50% 100%;animation:sbr 3.6s ease-in-out infinite;transition:opacity .16s;filter:drop-shadow(0 6px 9px #0a07243d)}
+@keyframes sbr{50%{transform:scale(1.006,.988)}}
+.snd .sb{opacity:0}.snd.hit .sb{opacity:1}.snd.hit .sa{opacity:0}.snd.hit .sn2{animation:pop .55s cubic-bezier(.3,1.6,.5,1)}@keyframes pop{0%{transform:scale(.94,1.05)}45%{transform:scale(1.05,.96) translateY(-7px)}100%{transform:none}}
+.snd .shd{position:absolute;left:50%;bottom:-2.6%;width:88%;height:9%;translate:-50% 0;border-radius:50%;background:radial-gradient(closest-side,#0a0618b8,#0a061866 55%,#0a061800)}
+.rm.foc .snd:not(.on) .sn2{filter:brightness(.86)}.zo .snd button{pointer-events:auto;cursor:pointer;inset:0 8%;border-radius:40px}
+/* نبضة صغيرة بتقول إنه بيتداس عليه، وبتختفي بعد أول مرة */
+.snd::after{content:"";position:absolute;z-index:2;left:50%;top:-22px;width:15px;height:15px;margin-left:-7.5px;border-radius:50%;background:#33F4FF;box-shadow:0 0 0 0 #33F4FF99;animation:sp1 1.9s ease-out infinite;opacity:0;transition:opacity .3s}.rest .snd::after{opacity:1}.rm.met .snd::after,.snd.on::after{opacity:0!important}@keyframes sp1{70%,100%{box-shadow:0 0 0 17px #33F4FF00}}
+.sy.sny{background:#12103A;color:#fff;box-shadow:0 0 0 1.5px #8A5CFB,0 14px 30px -12px #06042acc}.sy.sny b{color:#BFA6FF}.sy.sny::after{background:#12103A;box-shadow:1.5px 1.5px 0 #8A5CFB}.sy.sny[data-d=l]::after{box-shadow:-1.5px 1.5px 0 #8A5CFB}.sy.sny[data-d=r]::after{box-shadow:1.5px -1.5px 0 #8A5CFB}
+.go5{display:grid;gap:5px;margin:8px 0 2px;pointer-events:auto}.go5 button{display:flex;align-items:center;gap:10px;min-height:44px;padding:4px 12px 6px;border-radius:10px;background:#ffffff14;color:#fff;font:600 15px/1.35 var(--h);text-align:start;transition:background .15s}.go5 button b{font:italic 900 20px/1 var(--n)!important;color:#C9A8FF!important;min-width:16px}.go5 button:hover,.go5 button:focus-visible{background:var(--go)}.go5 button:hover b,.go5 button:focus-visible b{color:#fff!important}
+/* ---------- حركة كل أوضة ---------- */
+.led{position:absolute;left:206px;top:283px;width:120px;height:350px;opacity:0;pointer-events:none;background:radial-gradient(closest-side,#53AAFDcc,#53AAFD00);mix-blend-mode:screen}.boot .led{animation:led 2.4s ease-out}@keyframes led{8%,24%,40%{opacity:.9}16%,32%{opacity:.15}60%{opacity:.7}}
+.boot .sc>*{animation:bt1 1.5s steps(1) both}@keyframes bt1{0%{opacity:0}18%{opacity:1}24%{opacity:0}36%{opacity:1}42%{opacity:.2}54%{opacity:1}}.boot .sc{box-shadow:0 0 34px #53AAFD}
+.rec{position:absolute;left:14px;top:12px;font:italic 900 34px/1 var(--n);color:#fff;padding-left:34px;opacity:0}.rec::before{content:"";position:absolute;left:0;top:5px;width:24px;height:24px;border-radius:50%;background:#FF3B5C;animation:rc 1s steps(2) infinite}@keyframes rc{50%{opacity:.15}}.clap .rec{opacity:1}
+.clap .zo::after{content:"";position:absolute;inset:0;z-index:7;background:#fff;pointer-events:none;animation:fl1 .5s ease-out both}@keyframes fl1{0%{opacity:.55}100%{opacity:0}}
+.zap .sc::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(#fff 0 2px,#6a6a80 2px 4px,#1c1c2c 4px 7px);animation:zp .6s steps(5) both}@keyframes zp{0%{opacity:1;transform:translateY(0)}80%{opacity:.8;transform:translateY(-14px)}100%{opacity:0}}
+/* ---------- من نحن: كلهم حقيقيين، والبنفسجي ورا الشخص بس ---------- */
+.cast>button{filter:brightness(.64) saturate(.85)}.cast>button:hover{filter:brightness(.8)}.cast [aria-pressed=true]{filter:drop-shadow(0 0 40px color-mix(in srgb,var(--c1) 60%,transparent))}.cast [aria-pressed=true]:hover{filter:drop-shadow(0 0 40px color-mix(in srgb,var(--c1) 60%,transparent))}
+/* ---------- سند في باقي الصفحة: مرة واحدة في كل قسم ---------- */
+.fqh{position:relative}.sdf{height:clamp(300px,31vw,440px);width:auto;margin-top:26px;filter:drop-shadow(0 22px 26px #000a)}
+.sdc{position:absolute;bottom:26px;left:7vw;height:min(46%,430px);width:auto;z-index:1;pointer-events:none;filter:drop-shadow(0 18px 20px #0009)}[dir=ltr] .sdc{left:auto;right:7vw}.ct .w{position:relative;z-index:2}
+.dock .sdk{height:76px;width:auto;align-self:flex-end;margin:-30px -4px -8px 0;margin-inline:0 -2px;object-fit:cover;object-position:50% 0;flex:none}.dock>div{padding-inline-start:12px}
+@media(max-width:860px){.sdf{display:none}.sdc{height:52vw;left:auto;right:6vw;bottom:14px}[dir=ltr] .sdc{right:6vw}}
+/* ---------- الموبايل: الكاميرا بتمشي للي بيتكلم، والسحب بالإيد ---------- */
+@media(max-width:900px){.pl.glide{transition:transform .5s cubic-bezier(.3,.8,.25,1)}.pwin{touch-action:pan-y}.snd::after{width:18px;height:18px;margin-left:-9px}.go5{grid-template-columns:1fr 1fr}.go5 button{padding-inline:9px;font-size:13.5px;gap:7px}.sy:has(.go5){max-width:min(300px,calc(100vw - 16px))}}
+@media(prefers-reduced-motion:reduce){.snd .sn2 img,.snd::after,.snd.hit .sn2,.rec::before,.boot .sc>*,.boot .led,.clap .zo::after,.zap .sc::after{animation:none}.pl.glide,.zo>img.bg{transition:none}}
+/* الموبايل: دور القنوات بملء الكادر، والسحب بيوصّل للأطراف. والاسم الطويل في شريط الفريق ميتقصّش */
+@media(max-width:900px){.rm[data-i="3"] .zo{transform:none!important}.tabz button{font-size:clamp(11px,3.05vw,13px);letter-spacing:-.01em}}
+@media(max-width:420px){[dir=ltr] .tabz button{font-size:10.6px;padding-inline:0;letter-spacing:-.02em}}
+/* ---------- النسخة 11: ناس مضافين من اللوحة، ومعرض المشاريع ---------- */
+.zo .ovp img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:50% 100%;max-width:none;animation:none;filter:brightness(.93) saturate(.95) drop-shadow(0 6px 9px #0a07243d);transition:filter .3s}.zo .ovp .shd{position:absolute;left:50%;bottom:-2.4%;width:92%;height:7%;translate:-50% 0;border-radius:50%;background:radial-gradient(closest-side,#0a0618a8,#0a061855 55%,#0a061800)}.zo .ovp.on img{filter:drop-shadow(0 0 22px color-mix(in srgb,var(--c1) 70%,transparent))}
+.tg .nlg{display:grid;place-items:center;height:100%;padding:6px 10px;font:700 17px/1.4 var(--h);color:var(--dink);text-align:center}
+.nod{display:grid;grid-template:minmax(0,1fr)/minmax(0,1fr);place-items:center;height:100%;min-height:0;padding:18px}.nod img{width:100%;height:100%;object-fit:contain}
+.tabz [aria-pressed=true]:hover{background:#fff;color:var(--dink)}
+.lo2 button>b{font:700 16px/1.3 var(--h)}
+.al{background:var(--night);padding-block:clamp(70px,7.4vw,116px)}.al h2{font-size:clamp(30px,3.6vw,50px)}.alf{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.alf button{min-height:48px;padding:4px 20px 7px;border-radius:13px;background:#ffffff14;font:600 16px/1.3 var(--h)}.alf [aria-pressed=true]{background:#fff;color:var(--dink)}
+.alg{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:26px 20px;margin-top:30px}.alg.big{grid-template-columns:repeat(auto-fill,minmax(320px,1fr))}.alg button{display:block;width:100%;text-align:start}.alg img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:18px;transition:transform .25s}.alg button:hover img{transform:translateY(-5px)}.alg b{display:block;font:700 19px/1.5 var(--h);margin-top:12px}.alg small{color:var(--mute);font-size:16px}
+.alg.rail{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:14px}.alg.rail li{flex:0 0 min(270px,70vw);scroll-snap-align:start}
+@media(min-width:901px){.tabz.many button{flex:1 1 0;min-width:0;font-size:15px}.tabz.many small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
+@media(max-width:900px){.alg,.alg.big{grid-template-columns:1fr 1fr;gap:20px 12px}.alg.rail{display:flex}.alg b{font-size:16px}.alg small{font-size:14.5px}.tabz.many{overflow-x:auto;justify-content:flex-start}.tabz.many button{flex:0 0 auto;min-width:84px;padding-inline:12px}}
+@media(prefers-reduced-motion:reduce){.alg img{transition:none}}
